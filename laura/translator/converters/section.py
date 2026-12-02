@@ -2074,7 +2074,7 @@ class SectionLatticeTranslator(SectionLattice):
         save: bool
             Flag to indicate whether to save the lattice to a file.
         beam: Beam | None
-            BDSIM `Beam` object.
+            pybdsim `Beam` object.
         charge_sign: int or float
             Beam particle charge sign; see
             :meth:`~laura.translator.converters.base.BaseElementTranslator.to_bdsim`.
@@ -2093,7 +2093,7 @@ class SectionLatticeTranslator(SectionLattice):
         Returns
         -------
         Machine
-            A BDSIM `Machine` object, with its ``integratorSet`` and
+            A pybdsim `Machine` object, with its ``integratorSet`` and
             ``buildPoleFaceGeometry=0`` options set; add to ``machine.options``
             rather than replacing them.
         """
